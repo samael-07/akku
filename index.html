@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Something ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <main class="landing">
+    <div class="sun-glow"></div>
+    <p class="eyebrow">एक छोटी सी कहानी...</p>
+    <h1>For you.</h1>
+    <p class="hint">Tap the button when you're ready.</p>
+    <button id="openBtn">Open <span>♥</span></button>
+  </main>
+
+  <div id="overlay" class="overlay" aria-hidden="true">
+    <div class="popup">
+      <button id="closeBtn" class="close" aria-label="Close">×</button>
+
+      <div class="photo-wrap">
+        <div class="photo-light"></div>
+        <img id="photo" src="media/photo.jpeg" alt="Your photo">
+      </div>
+
+      <div class="caption">
+        <span class="line"></span>
+        <p id="dialogueText"></p><span class="cursor">|</span>
+        <span class="line"></span>
+      </div>
+
+      <button id="replayBtn" class="replay">↻ Play again</button>
+      <audio id="song" src="media/song.mp3" preload="auto"></audio>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
