@@ -1,1 +1,0 @@
-const scene=document.querySelector('.scene'),start=document.querySelector('#start'),song=document.querySelector('#song');async function begin(){scene.classList.add('started');try{await song.play()}catch(e){}}start.addEventListener('click',begin);window.addEventListener('load',async()=>{try{await song.play();scene.classList.add('started')}catch(e){}});
